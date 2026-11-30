@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T18:29:23.485Z",
+  "generated_at": "2026-11-30T15:56:00.197Z",
   "count": 99,
   "packages": [
     {
@@ -624,18 +624,26 @@
     },
     {
       "id": "infinitesplashtext",
-      "name": "Infinite Splash Text!",
+      "name": "Infinite Splash Text",
       "author": "LCEGuys",
-      "description": "Splashes made by the community, for the community!",
-      "extended_description": "2166 Community Splashes - 384 Official Splashes!\n\nFirst Emerald Exclusive Drop, R.I.P LCEList",
+      "description": "Splashes made by the community for the community",
+      "extended_description": "2221 Community Splashes - 384 Official Splashes\n\nThis Update Changes and Removes some Splashes!\n\nLook for the LCE Guys Discord to suggest a splash!",
       "category": [
         "Mod"
       ],
       "thumbnail": "infinitesplashtext.gif",
       "zips": {
-        "INFINITESPLASHTEXT 8.zip": "Common/Media/MediaWindows64"
+        "INFINITESPLASHTEXT9.zip": "Common/Media/MediaWindows64"
       },
-      "version": "1.0.8"
+      "version": "1.0.9",
+      "required_versions": [
+        "revelations",
+        "legacy_evolved",
+        "360revived",
+        "legacy_nether_fork",
+        "moon_edition",
+        "test"
+      ]
     },
     {
       "id": "joesspecialskins",
