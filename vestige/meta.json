@@ -1,0 +1,18 @@
+{
+  "id": "vestige",
+  "name": "Vestige Mod",
+  "author": "oven500fair",
+  "description": "More Content",
+  "extended_description": "New Dimension: The Borderworld\n22 New Blocks\n4 Unique Biomes\n3 Smaller Biomes\n3 New Tool & Armor Tiers\n4 New Food Items\n",
+  "category": [
+    "Mod"
+  ],
+  "thumbnail": "2026-12-11_14.57.07.png",
+  "zips": {
+    "vestige.zip": "mods"
+  },
+  "version": "1.0.0",
+  "required_versions": [
+    "legacy_nether_fork"
+  ]
+}
