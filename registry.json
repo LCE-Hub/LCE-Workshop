@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T14:48:05.978Z",
-  "count": 99,
+  "generated_at": "2026-12-13T14:49:01.092Z",
+  "count": 100,
   "packages": [
     {
       "id": "1-20-skin",
@@ -90,6 +90,24 @@
         "Skin Pack 420.zip": "{DLCDir}"
       },
       "version": "420.0.1"
+    },
+    {
+      "id": "b-blocks",
+      "name": "BBlocks",
+      "author": "oven500fair",
+      "description": "More Blocks",
+      "extended_description": "Currently Adds:\nRedstone Brick\nSmooth Redstone\nLapis Brick\nSmooth Lapis\nSand Brick\nStained Sand Brick\nSnow Brick\nSmooth Ice\nBlazing Brick\nBlack Quartz Blocks\nLamp\nAmbient Lamp\nSnow Lamp\nObsidian Glass",
+      "category": [
+        "Mod"
+      ],
+      "thumbnail": "bblocks_thumbnail.png",
+      "zips": {
+        "bblocks.zip": "mods"
+      },
+      "version": "1.0.0",
+      "required_versions": [
+        "legacy_nether_fork"
+      ]
     },
     {
       "id": "barebones",
