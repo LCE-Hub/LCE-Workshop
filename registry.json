@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:56:00.197Z",
+  "generated_at": "2026-12-13T14:48:05.978Z",
   "count": 99,
   "packages": [
     {
@@ -762,7 +762,7 @@
     {
       "id": "mikusmodules",
       "name": "Miku's Modules +",
-      "author": "dydymiku_",
+      "author": "NeuroMiku_",
       "description": "A 3D Hatsune Miku Skin Pack that has a great goal: bringing all the Project Diva modules back into Legacy Console Edition, made solo by an autistic lover of Hatsune Miku. Made in France :)",
       "extended_description": "Special thanks for Deca_dent for the OG 3D Miku model and Sails for the encouragement along with the entire community, without this, the entire project wouldn't be possible. Long live Hatsune Miku! ^^",
       "category": [
@@ -1341,7 +1341,7 @@
     {
       "id": "tetovariants",
       "name": "Teto Variants",
-      "author": "dydymiku_",
+      "author": "NeuroMiku_",
       "description": "A 3D Kasane Teto Skin Pack that's taking all the differents variations of our sweet, lovely baguette lover!",
       "extended_description": "",
       "category": [
