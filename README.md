@@ -13,13 +13,13 @@ The Workshop is a free, open-source alternative to the Minecraft Marketplace for
 - **Texture Packs**
 - **DLCs**: Expansion packs, maps, etc.
 - **Mods**: Using mod loaders, of course.
-- **Emerald Launcher Plugins**
+- ~~**Emerald Launcher Plugins**~~ *Discontinued since 2.0.0*
 - **Custom versions to add to your launcher**
 - **Worlds**
 
 ## How to Contribute
 
-We welcome contributors! To add your content to the workshop:
+We welcome contributors! To add your content to the workshop, use [Piston](https://lcehub.org/piston), or manually:
 
 1. **Fork this repository.**
 2. **Upload your content**: Create a subfolder with your mod ID and place your assets (zips, thumbnails).
