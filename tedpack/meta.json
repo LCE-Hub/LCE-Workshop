@@ -1,0 +1,15 @@
+{
+  "id": "tedpack",
+  "name": "The Ted Skin Pack",
+  "author": "LCEGuys",
+  "description": "Created by Dllie and NeuroMiku!",
+  "extended_description": "To Celebrate the Ted Animated Series that's now out on streaming platforms i refuse to shout out here\n\nSkin Credits:\nTed - NeuroMiku\nJohn - NeuroMiku\nSusan - NeuroMiku\nMatty - Dllie\nDonny - Dllie\nFlash Gordon - Dllie\n\nAll 3D Models done by NeuroMiku!\n\nAll Ted Properties belong to Seth McFarlane &\nFuzzy Door Productions.\n",
+  "category": [
+    "Skin"
+  ],
+  "thumbnail": "InShot_20261217_121855681.jpg",
+  "zips": {
+    "The Ted Pack.zip": "{DLCDir}"
+  },
+  "version": "1.0.0"
+}
