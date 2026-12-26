@@ -1,0 +1,15 @@
+{
+  "id": "14327041",
+  "name": "Legacy Larpers Skin Pack",
+  "author": "WrongWarp26",
+  "description": "A collection of all of our skins",
+  "extended_description": "A collection of all of the friend group's skins.",
+  "category": [
+    "Skin"
+  ],
+  "thumbnail": "14327041.png",
+  "zips": {
+    "Legacy Larpers.zip": "{DLCDir}"
+  },
+  "version": "1.0.0"
+}
