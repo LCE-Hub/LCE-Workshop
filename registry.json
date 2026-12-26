@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:45:50.313Z",
-  "count": 102,
+  "generated_at": "2026-12-26T23:19:56.998Z",
+  "count": 103,
   "packages": [
     {
       "id": "1-20-skin",
@@ -39,6 +39,21 @@
       "required_versions": [
         "legacy_evolved"
       ]
+    },
+    {
+      "id": "14327041",
+      "name": "Legacy Larpers Skin Pack",
+      "author": "WrongWarp26",
+      "description": "A collection of all of our skins",
+      "extended_description": "A collection of all of the friend group's skins.",
+      "category": [
+        "Skin"
+      ],
+      "thumbnail": "14327041.png",
+      "zips": {
+        "Legacy Larpers.zip": "{DLCDir}"
+      },
+      "version": "1.0.0"
     },
     {
       "id": "1453",
