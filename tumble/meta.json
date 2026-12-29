@@ -1,0 +1,15 @@
+{
+  "id": "tumble",
+  "name": "Tumble (LegacyEX mod framework)",
+  "author": "sondregd123-oss",
+  "description": "LegacyEX ONLY!. Adds a Mods menu to the game and lets mods add tools, armour, ores and so on.",
+  "extended_description": "# Tumble\n\nA modding framework for LegacyEX on Windows. No game files are replaced.\n\n**LegacyEX only.** It does not work on other versions, even if the launcher lets you pick them.\n\n## What it adds\n\n- **A Mods menu** (Help & Options > Mods) that lists your mods and turns them on or off\n- **More for mod makers, using only Lua:** tools, armour, ores, required pickaxe levels, fireproof items, and upgrades that keep enchantments\n\n## Good to know\n\n- Made for the [v0.1.2 release of 6finality/LegacyEX](https://github.com/6finality/LegacyEX/releases/tag/v0.1.2), as updated on 27 December 2026. A game update may stop it from loading.\n- Playing on online servers and installing through the launcher have not been tested yet.\n- It contains a DLL. The source code is on GitHub (GPL-3.0).\n\nGuide and source code: [Tumble on GitHub](https://github.com/sondregd123-oss/Tumble)\n\nUnofficial fan project, not made by the LegacyEX developers, Mojang or Microsoft.",
+  "category": [
+    "Mod"
+  ],
+  "thumbnail": "thumbnail.png",
+  "zips": {
+    "Tumble.zip": ""
+  },
+  "version": "1.1.3"
+}
