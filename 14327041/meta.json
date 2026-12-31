@@ -2,14 +2,14 @@
   "id": "14327041",
   "name": "Legacy Larpers Skin Pack",
   "author": "WrongWarp26",
-  "description": "A collection of all of our skins",
-  "extended_description": "A collection of all of the friend group's skins.",
+  "description": "A collection of the friend group's skins.",
+  "extended_description": "# LEGACY LARPERS SKIN PACK - CREDITS\n\nThumbnail/pack icon by Pixel\n\n- Avalon by ?\n- Avalon (Christmas) by ? and TalentNico\n- Baldboy and all variants by trexninja411\n- Frogastone and all variants by cNightemerald\n- Stitchfrog and all variants by cNightemerald\n- Shiro and all variants cNightemerald\n- Moniris and all variants by cNightemerald\n- Harture by cNightemerald\n- Tachi by cNightemerald\n- Burnius by Hwajooon [ORIGINAL: Bastard Tyler, the Creator]\n- Sosa and all variants by burniustoastius\n- Kick by Kokiza\n- DroidTA by Korumax, DroidTA and Kokiza\n- DroidTA (White-Blonde) by Korumax, DroidTA and Kokiza\n- DroidTA (Classic) by Korumax and DroidTA\n- DroidTA (Pirate) by Korumax, DroidTA, Pixel\n- DroidTA (Lore-Accurate) by DroidTA\n- DroidTA (Chef) by DrEzeanDev\n- DroidTA (Lame) by Kokiza\n- DroidTA (Classic Lame) by Korumax, DroidTA and NameMC\n- DroidTA (Dress) by Kokiza\n- September by Kokiza\n- Kokiza and all variants by Kokiza\n- Mercy by ParkerThePanda\n- Mercy (Christmas) by ParkerThePanda and TalentNico\n- Mercy (Classic) by ?\n- Mercy (Classic Suit) by ?\n- Stella by fluxxywavez\n- Mimi (Christmas) by fluxxywavez\n- Nico and all variants by TalentNico\n- Pig by ?\n- Pig (Christmas) by ?\n- Pixel and all variants by kiar_riptide, Pixel, and Kokiza\n- RoDrogas by RoDrogas\n- RoDrogas (Drigo' Man) by Kokiza\n- Evelyn by Kokiza\n- Chuddy Kie by vivkiefrat\n- cement consumer by Pixel\n- Nikordy by Nikordy\n- Eveep23 by Eveep23\n- Skinny by ?\n- Requiem by ?\n- TheBigDog by ?\n- Sand Muncher by Pixel\n- Rock Muncher by Pixel\n- SANSBOT by cNightemerald\n\n# LEGACY LARPERS SKIN PACK - CHANGELOG\n\nUpdate 1.1.0\n- Updated render\n- Removed duplicate September skin\n- Added Frogastone (Suit), Stitchfrog (Suit), Shiro (2022), Moniris, Moniris (Casual), Hature, Tachi, Kick, RoDrogas (Drigo' Man), Evelyn, and SANSBOT",
   "category": [
     "Skin"
   ],
-  "thumbnail": "14327041.png",
+  "thumbnail": "LLS_1920.jpg",
   "zips": {
-    "Legacy%20Larpers.zip": "{DLCDir}"
+    "LegacyLarpers.zip": "{DLCDir}"
   },
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
