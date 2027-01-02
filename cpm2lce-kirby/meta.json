@@ -1,0 +1,18 @@
+{
+  "id": "cpm2lce-kirby",
+  "name": "Kirby!",
+  "author": "the6u6",
+  "description": "RuyGuyEffect's Kirby player model ported to LCE.",
+  "extended_description": "This is a skin pack based on RyGuyEffect's Kirby CPM made with the use of the CPM2LCE Python script (which will be uploaded to the LCE Hub Discord once it's done). Please note that this does not include every single hat the original model did as they didn't fit inside LCE's 64x64 limit. There are also no animations.\nKnown issues (will be fixed soon):\n- The pack's icon is currently the one from the \"Star Wars Classic Skin Pack\";\n- The skin pack does not yet load properly on Cafeberry, Hellish Ends or Lost Legacy.",
+  "category": [
+    "Skin"
+  ],
+  "thumbnail": "Screenshot_2027-01-02_04-28-27.png",
+  "zips": {
+    "cpm2lce-kirby.zip": "{DLCDir}"
+  },
+  "version": "0.1",
+  "required_versions": [
+    "legacy_evolved"
+  ]
+}
